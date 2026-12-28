@@ -1,1 +1,11 @@
 -->  AWS CLI needs to be setup in order to work with kubectl and eksctl.
+--> If using EKS, pls use amazon-vended kubectl binary available on AWS documentation which is designed specifically for EKS by AWS.
+
+AWS CLI - to manage AWS services
+kubectl CLI - to manage k8s clusters
+eksctl CLI - to manage EKS clusters specifically
+
+
+
+EKS CLUSTER
+------------
